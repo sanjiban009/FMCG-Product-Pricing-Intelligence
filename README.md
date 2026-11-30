@@ -36,12 +36,12 @@ The 11,520 records cover 20 SKUs, four regions, three channels and 48 fiscal mon
 - The action queue uses the first matching rule in this order: gross margin below 12%, unit cost growth exceeding net price growth by over 3 percentage points, promotion rate above 13% with declining margin (or no prior-year comparison), and units down more than 5% year over year. Trigger thresholds are illustrative business assumptions.
 - Sales attached to flagged SKUs represent their net sales in the filtered period. The margin-floor price equation holds current weighted unit cost constant.
 
-## Desktop screenshots
+## Screenshots
 
-![Executive overview](screenshots/01-executive-overview.png)
+<img width="1440" height="1080" alt="04-about-the-project" src="https://github.com/user-attachments/assets/a48f79b0-70d3-49cf-b2e1-b6ec0c8f0189" />
+<img width="1440" height="1632" alt="03-sku-performance" src="https://github.com/user-attachments/assets/b51ad84f-0b67-461a-a2b0-7c4e38c023b4" />
+<img width="1440" height="1440" alt="02-pricing-actions" src="https://github.com/user-attachments/assets/10c49e2b-42da-4a5f-8e1f-5b19748537df" />
+<img width="1440" height="1080" alt="01-executive-overview" src="https://github.com/user-attachments/assets/b2e616a3-9709-43c5-b1c9-8e077855ea5c" />
 
-![Pricing action queue](screenshots/02-pricing-actions.png)
 
-![SKU performance](screenshots/03-sku-performance.png)
 
-![About the project](screenshots/04-about-the-project.png)
