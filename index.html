@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="FMCG pricing analytics across four Indian financial years."><title>FMCG Product Pricing Intelligence</title><link rel="stylesheet" href="style.css"><script defer src="data/pricing-data.js"></script><script defer src="app.js"></script></head>
+<body>
+<header><div class="brand"><span class="mark" aria-hidden="true">₹</span><span>Commercial Analytics<small>FMCG PORTFOLIO</small></span></div><span class="demo">Synthetic data</span></header>
+<div class="dashboard">
+<aside aria-label="Dashboard navigation and filters">
+<div class="side-label">DASHBOARD</div>
+<nav aria-label="Dashboard views"><button class="selected" aria-pressed="true" data-view="overview">Executive overview</button><button aria-pressed="false" data-view="actions">Pricing actions</button><button aria-pressed="false" data-view="products">SKU performance</button><button aria-pressed="false" data-view="about">About the project</button></nav>
+<div class="side-label filter-label">FILTERS</div>
+<form id="filters"><label>Financial year<select id="year"></select></label><label>FYTD through<select id="month"></select></label><label>Category<select id="category"></select></label><label>Region<select id="region"></select></label><label>Channel<select id="channel"></select></label><button type="reset">Reset</button></form>
+</aside>
+<main>
+<div class="hero"><div><div class="eyebrow">INDIA / PRICING & PROFITABILITY</div><h1>Product Pricing Intelligence</h1><p>Track price realisation, margin pressure and the SKUs that need action.</p></div><div class="scope" id="scope"></div></div>
+<section id="kpis" aria-label="Key metrics" aria-live="polite"></section>
+<section id="overview">
+<article class="brief" aria-labelledby="story-title"><div class="eyebrow">FYTD PRICING BRIEF</div><h2 id="story-title"></h2><div class="story-grid" aria-live="polite"><div><h3>What changed</h3><p id="story-result"></p></div><div><h3>What to investigate</h3><p id="story-driver"></p></div><div><h3>What to do next</h3><p id="story-action"></p></div></div></article>
+<div class="grid"><article><h2>Four-year revenue comparison</h2><p class="caption" id="comparison"></p><div id="bars"></div></article><article><h2>Category margin</h2><p class="caption">Gross profit as a share of net sales</p><div id="categories"></div></article></div><article class="full"><h2>Monthly net sales and margin</h2><p class="caption">Selected FY · April through the selected cutoff</p><div id="trend"></div></article></section>
+<section id="actions" hidden><article><h2>Pricing action queue</h2><p class="caption" id="insight"></p><div id="queue" class="queue"></div></article></section>
+<section id="products" hidden><article><div class="tablehead"><div><h2>SKU performance</h2><p class="caption">Weighted unit economics in ₹ · ranked by net sales</p></div><button id="download">Download filtered CSV</button></div><div class="scroll"><table><thead><tr><th>Product</th><th>Units</th><th>MRP</th><th>Net price</th><th>Unit cost</th><th>Promo %</th><th>Net sales</th><th>Margin</th><th>YoY margin</th></tr></thead><tbody id="skuRows"></tbody></table></div></article></section>
+<section id="about" hidden><article class="about"><h2>About the project</h2><p>Built for FMCG pricing, finance and sales teams reviewing whether revenue growth is translating into gross profit. The dashboard follows three questions. How did pricing and margin move? Which SKUs warrant a closer look? Who should act next?</p><dl><dt>Coverage</dt><dd>20 synthetic SKUs across four categories, four regions and three channels. FY 2022–23 through FY 2025–26.</dd><dt>Comparison</dt><dd>Every year uses the same April-to-cutoff window. April–November is the default. Select March for a full-year view.</dd><dt>Decision rules</dt><dd>The queue checks the margin floor, cost growth versus net price growth, promotion pressure and volume decline. It lists the first matching rule and ranks SKUs with the same trigger by net sales.</dd></dl></article></section>
+<footer>Indian financial year · April–March · MRP includes GST. Sales, promotions and COGS use ex-GST values.</footer>
+</main></div></body></html>
